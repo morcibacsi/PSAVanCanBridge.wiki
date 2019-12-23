@@ -1,5 +1,3 @@
-# History
-
 It was 2013 or maybe 2014 when I first found a [french forum](http://www.forum-auto.com/les-clubs/peugeot-206-207/sujet174953.htm) where some guys were discussing about reverse engineering VAN bus communication. They tried to replicate the functionality of the CD changer with a PIC based hardware. They gathered a lot of information about the protocol and identified most of the frames which they published on the [rt3wiki forum](http://rt3wiki.free.fr) which was already down when I found it's address.
 
 By that time I did not have much knowledge about electronics, C nor assembly programming so replicating their work was impossible for me. This was due to the lack of knowledge from my side and also there were no clear instructions on the internet on building the hardware interface not to mention the software part. I dug out some .hex files and I also found some [assembly source code](https://github.com/dwery/van-bus) which I could not manage to find out how to use. However I had some ideas of a new multifunction display which would replace the old display in my 307. 
