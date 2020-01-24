@@ -22,7 +22,7 @@ But back to my protocol bridge: I had to realize that for this kind of job the A
 
 So there we are... I started to study that board. I found out that this board includes a CAN controller so I don't have to develop as complicated PCB board as before. As I was thinking I remembered that the 'official V2C boards' and also the early boards from the french forum were using CAN transceivers to interface the VAN bus. As I was fiddling around with the ESP32 I found out that maybe I could use the RMT peripheral of the ESP32 to interface the bus. And I discovered that reading the VAN bus with the RMT peripheral is not that complicated, so I implemented the VAN bus reading utilizing the RMT peripheral of the ESP32. This was a huge breaktrough as after many years of struggling and fiddling around with the TSS463C, I actually had a working implementation. So this gave a boost to the whole project, an early prototype board was created, and finally I could actually focus on the business logic of the application.
 
-Things finally started to work. I discovered new information in the packets, and with some trial and error finally I understood how the various message types are working on the bus. Actually the information was there inside the datasheet of the TSS463, but finally it started to make sense for me. I found out that removing the original display from the car will remove some messages as the display is the initiator for the trip computer and the door statuses. So the project got a new direction, to include the TSS463C also on my ESP32 shield. However as it is a 3.3v device and the Atmel TSS463C IC I used is operating at 5v I need to include a level converter in the board. Fortunately there was some guy who built a circuit with a [TSS463C and a CAN transceiver](https://www.peugeotboard.de/threads/56330-508-mods-by-profor?p=409494&viewfull=1#post409494) so I could be sure that replacing the REMQ 0339 (Alcatel 2840) IC which was pretty hard to find with an easily available MCP2551 will work. I was happy for this finding as the MCP2551 does not require as much electronic parts as the other one. When I finally got a working board (the first version had several flaws) I implemented the code for reading the trip computer data. With the new board I could experiment more easily with the various messages. With the help of a PP2000 diagnostic software and by writing a simple monitoring tool I discovered some diagnostic packages, and I could include the internal temperature, and the airflow directions from the A/C ECU. 
+Things finally started to work. I discovered new information in the packets, and with some trial and error finally I understood how the various message types are working on the bus. Actually the information was there inside the datasheet of the TSS463, but finally it started to make sense for me. I found out that removing the original display from the car will remove some messages as the display is the initiator for the trip computer and the door statuses. So the project got a new direction, to [include the TSS463C also on my ESP32 shield](https://github.com/morcibacsi/PSAVanCanBridgeHW/tree/v1.4). However as it is a 3.3v device and the Atmel TSS463C IC I used is operating at 5v I need to include a level converter in the board. Fortunately there was some guy who built a circuit with a [TSS463C and a CAN transceiver](https://www.peugeotboard.de/threads/56330-508-mods-by-profor?p=409494&viewfull=1#post409494) so I could be sure that replacing the REMQ 0339 (Alcatel 2840) IC which was pretty hard to find with an easily available MCP2551 will work. I was happy for this finding as the MCP2551 does not require as much electronic parts as the other one. When I finally got a working board (the first version had several flaws) I implemented the code for reading the trip computer data. With the new board I could experiment more easily with the various messages. With the help of a PP2000 diagnostic software and by writing a simple monitoring tool I discovered some diagnostic packages, and I could include the internal temperature, and the airflow directions from the A/C ECU. 
 
 ![tss463_with_mcp2551](https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/tss463_with_mcp2551.jpg)
 
@@ -34,29 +34,29 @@ I tried to collect all the costs of the projects and it is around 1200 USD (in c
 
 
 PCB manufacturing
-  * 1st prototype: 23.12 USD (10 pcs) (7.130 Ft)
-  * 2nd prototype: 25 USD (20 pcs) (6.900 Ft)
-  * 3rd prototype: 15.76 USD (20 pcs) (4.559 Ft)
-  * 4th prototype: 32.23 USD (20 pcs) (9.694 Ft)
-  * 5th prototype: 32.23 USD (20 pcs) (9.651 Ft)
+  * 1st prototype: 23.12 USD (10 pcs) (7.130 HUF)
+  * 2nd prototype: 25 USD (20 pcs) (6.900 HUF)
+  * 3rd prototype: 15.76 USD (20 pcs) (4.559 HUF)
+  * 4th prototype: 32.23 USD (20 pcs) (9.694 HUF)
+  * 5th prototype: 32.23 USD (20 pcs) (9.651 HUF)
 
-  * CAN BSI: 16.000 Ft
-  * CAN odometer: 15.000 Ft
-  * VAN odometer1: 8.500 Ft
-  * VAN odometer2: 4.000 Ft
-  * V2C (orig): 37.534 Ft
-  * V2C+Rd43 (copy): 40.532 Ft
-  * MFD 8.446 Ft
-  * MFD 8.190 Ft
-  * MFD 8.034 Ft
-  * MFD 5.000 Ft
-  * RD4: 7.200 Ft
-  * RD45: 22.431 Ft
-  * RT3: 35.000 Ft
-  * Climate control+cables: 5.000 Ft 
-  * ISO-quadlock: 4.162 Ft
-  * Arduino modules: 2.160 Ft + 3.646 Ft + 2.603 Ft + 15.792 Ft
-  * Circuit components: 3.163 Ft + 1.150 Ft + 550 Ft + 5.160 Ft + 300 Ft + 2.592 Ft + 5.506 Ft + 2.059 Ft + 1.024 Ft + 5.149 Ft + 4.163 Ft + 3.812 Ft + 11.079 Ft + 4.723 Ft + 1.446 Ft + 2.478 Ft
-  * ESP32: 6.613 Ft + 2.043 Ft + 2.885 Ft + 993 Ft + 3.163 Ft
+  * CAN BSI: 16.000 HUF (~52 USD)
+  * CAN odometer: 15.000 HUF (~50 USD)
+  * VAN odometer1: 8.500 HUF (~28 USD)
+  * VAN odometer2: 4.000 HUF (~13 USD)
+  * V2C (orig): 37.534 HUF (~125 USD)
+  * V2C+RD43 (copy): 40.532 HUF (~130 USD)
+  * MFD 8.446 HUF (~28 USD)
+  * MFD 8.190 HUF (~26 USD)
+  * MFD 8.034 HUF (~25 USD)
+  * MFD 5.000 HUF (~16 USD)
+  * RD4: 7.200 HUF (~23 USD)
+  * RD45: 22.431 HUF (~72 USD)
+  * RT3: 35.000 HUF (~115 USD)
+  * Climate control+cables: 5.000 HUF (~16 USD)
+  * ISO-quadlock: 4.162 HUF (~13 USD)
+  * Arduino modules: 2.160 HUF + 3.646 HUF + 2.603 HUF + 15.792 HUF (~78 USD)
+  * Circuit components: 3.163 HUF + 1.150 HUF + 550 HUF + 5.160 HUF + 300 HUF + 2.592 HUF + 5.506 HUF + 2.059 HUF + 1.024 HUF + 5.149 HUF + 4.163 HUF + 3.812 HUF + 11.079 HUF + 4.723 HUF + 1.446 HUF + 2.478 HUF (~177 USD)
+  * ESP32: 6.613 HUF + 2.043 HUF + 2.885 HUF + 993 HUF + 3.163 HUF (~52 USD)
 
-Total: 357.215 Ft (~1200 USD in 2019)
+Total: 357.215 HUF (~1200 USD or ~ 1000 EUR in 2019)
