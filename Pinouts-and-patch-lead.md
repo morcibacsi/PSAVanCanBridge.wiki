@@ -51,19 +51,19 @@ The images can be found in the repository.
     <td>B5</td>
     <td>+ Front Left speaker</td>
     <td>A5</td>
-    <td></td>
+    <td>Power for electric aerial (remote +12V for amplifier)</td>
   </tr>
   <tr>
     <td>B6</td>
     <td>- Front Left speaker</td>
     <td>A6</td>
-    <td></td>
+    <td>+12V (switched on ignition)</td>
   </tr>
   <tr>
     <td>B7</td>
     <td>+ Rear Left speaker</td>
     <td>A7</td>
-    <td></td>
+    <td>+12V (permanent)</td>
   </tr>
   <tr>
     <td>B8</td>
@@ -155,7 +155,7 @@ The images can be found in the repository.
         <td>A3</td>
         <td>+ Front Left speaker</td>
         <td>A11</td>
-        <td></td>
+        <td>Power for electric aerial (remote +12V for amplifier)</td>
     </tr>
     <tr>
         <td>A4</td>
