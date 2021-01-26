@@ -18,7 +18,7 @@ The images can be found in the repository.
 
 <table>
   <tr>
-    <td rowspan="9"><img align="left" width="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/iso_connector.png"></td>
+    <td rowspan="9"><img align="left" width="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/wiki/iso_connector.png"></td>
     <td></td>
     <td></td>
     <td></td>
@@ -77,7 +77,7 @@ The images can be found in the repository.
 
 <table>
   <tr>
-    <td rowspan="13"><img align="left" height="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/can_display_connector.png"></td>
+    <td rowspan="13"><img align="left" height="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/wiki/can_display_connector.png"></td>
     <td></td>
   </tr>
   <tr>
@@ -134,7 +134,7 @@ The images can be found in the repository.
 
 <table>
     <tr>
-        <td rowspan="9"><img align="left" width="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/quadlock_connector.jpg"></td>
+        <td rowspan="9"><img align="left" width="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/wiki/quadlock_connector.jpg"></td>
         <td></td>
         <td></td>
         <td></td>
@@ -194,7 +194,7 @@ The images can be found in the repository.
 
 <table>
     <tr>
-        <td rowspan="9"><img align="left" width="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/jst_xh6.png"></td>
+        <td rowspan="9"><img align="left" width="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/wiki/jst_xh6.png"></td>
         <td></td>
     </tr>
     <tr>
