@@ -1,5 +1,3 @@
-# Updating the firmware without compiling
-
 In the releases section there are binaries which can be installed with the Flash download tool from Espressif. Follow these steps to install them:
 
 1. Download the Flash Download Tools (ESP8266 & ESP32 & ESP32-S2) from here: [https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools)
