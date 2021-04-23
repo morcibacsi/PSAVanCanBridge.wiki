@@ -4,3 +4,4 @@ Here you can read about the history of the project, and you can find the descrip
 
 * [[History]]
 * [[Pinouts-and-patch-lead]]
+* [[Debugging]]
