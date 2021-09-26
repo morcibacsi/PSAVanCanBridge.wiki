@@ -106,7 +106,7 @@ The images can be found in the repository.
   </tr>
   <tr>
     <td>7</td>
-    <td>CAN Low</td>
+    <td>CAN Low (9025)</td>
   </tr>
   <tr>
     <td>8</td>
@@ -114,7 +114,7 @@ The images can be found in the repository.
   </tr>
   <tr>
     <td>9</td>
-    <td>CAN High</td>
+    <td>CAN High (9024)</td>
   </tr>
   <tr>
     <td>10</td>
@@ -149,7 +149,7 @@ The images can be found in the repository.
         <td>A2</td>
         <td>+ Front Right speaker</td>
         <td>A10</td>
-        <td>CAN High</td>
+        <td>CAN High (9024)</td>
     </tr>
     <tr>
         <td>A3</td>
@@ -167,7 +167,7 @@ The images can be found in the repository.
         <td>A5</td>
         <td>- Rear Right speaker</td>
         <td>A13</td>
-        <td>CAN Low</td>
+        <td>CAN Low (9025)</td>
     </tr>
     <tr>
         <td>A6</td>
