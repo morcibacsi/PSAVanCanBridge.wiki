@@ -73,7 +73,7 @@ The images can be found in the repository.
   </tr>
 </table>
 
-## Display connector pinout
+## Display connector pinout (12 pin)
 
 <table>
   <tr>
@@ -127,6 +127,39 @@ The images can be found in the repository.
   <tr>
     <td>12</td>
     <td></td>
+  </tr>
+</table>
+
+## Display connector pinout (6 pin)
+
+<table>
+  <tr>
+    <td rowspan="13"><img align="left" height="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/wiki/can_display_connector_6_pin.png"></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>+12V</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>GND</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>CAN High (9024)</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>CAN Low (9025)</td>
   </tr>
 </table>
 
