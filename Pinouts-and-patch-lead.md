@@ -163,6 +163,39 @@ The images can be found in the repository.
   </tr>
 </table>
 
+## Matrix display (MATT) connector pinout (6 pin)
+
+<table>
+  <tr>
+    <td rowspan="13"><img align="left" height="200" src="https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/wiki/can_display_connector_6_pin.png"></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>+12V</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>CAN Low</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>CAN High</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>GND</td>
+  </tr>
+</table>
+
 ## Quadlock connector pinout
 
 <table>
