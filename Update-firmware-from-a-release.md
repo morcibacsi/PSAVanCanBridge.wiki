@@ -16,6 +16,12 @@ In the releases section there are binaries which can be installed with the Flash
 
 7. Browse the extracted firmware file, tick the checkbox, and set the address to: 0x10000
 Set the application like shown below. (don't forget to select the COM port as well)
+    When you try to upload to an ESP32 which was never programmed from Arduino then you need to upload these files as well:
+    * [boot_app0.bin](https://github.com/morcibacsi/PSAVanCanBridge/raw/master/bin/boot_app0.bin)
+    * [bootloader.bin](https://github.com/morcibacsi/PSAVanCanBridge/raw/master/bin/bootloader.bin)
+    * [partitions2.bin](https://github.com/morcibacsi/PSAVanCanBridge/raw/master/bin/partitions2.bin)
+
+    Otherwise it is enough to just upload the firmware @0x10000
 
 ![components](https://github.com/morcibacsi/PSAVanCanBridge/raw/master/images/wiki/fw_install_03.png)
 
